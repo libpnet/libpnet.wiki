@@ -10,7 +10,7 @@ I encountered a similar issue when compiling my Rust project that depends on the
 
 2. **Locate the Packet.lib Library:**
 
-   Find the `Packet.lib` library file on your system. In my case, I located it in `C:\Users\erdt-cyber\Downloads\WpdPack_4_1_2\WpdPack\Lib\x64\Packet.lib`. This is the library we need to link to in our Rust project.
+   Find the `Packet.lib` library file on your system. In my case, I located it in `C:\Users\Downloads\WpdPack_4_1_2\WpdPack\Lib\x64\Packet.lib`. This is the library we need to link to in our Rust project.
 
 3. **Place Packet.lib in the Visual Studio Library Directory:**
 
